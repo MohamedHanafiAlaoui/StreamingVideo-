@@ -1,0 +1,41 @@
+.mylist-container {
+    padding: 20px;
+}
+
+.mylist-title {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+/* EMPTY LIST */
+.empty-list {
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-size: 22px;
+}
+
+/* REMOVE BUTTONS */
+.remove-buttons {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.remove-btn {
+    background-color: #e50914;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+    .remove-btn:hover {
+        background-color: #b20710;
+    }

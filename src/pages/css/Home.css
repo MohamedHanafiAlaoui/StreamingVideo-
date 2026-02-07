@@ -1,0 +1,71 @@
+.home-container {
+    padding: 20px;
+}
+
+/* TITLE */
+.catalog-title {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+/* FILTERS */
+.filters-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.search-input {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+    background: #222;
+    color: white;
+}
+
+.filter-select {
+    padding: 8px 12px;
+    border-radius: 4px;
+    background: #222;
+    color: white;
+    border: none;
+    outline: none;
+}
+
+/* PAGINATION */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px 0;
+    gap: 15px;
+}
+
+.pagination-btn {
+    padding: 8px 15px;
+    background-color: #e50914;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+    .pagination-btn:hover {
+        background-color: #b20710;
+    }
+
+    .pagination-btn:disabled {
+        background-color: #444;
+        cursor: not-allowed;
+    }
+
+.pagination-info {
+    color: white;
+    font-size: 16px;
+}
